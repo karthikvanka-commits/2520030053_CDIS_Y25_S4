@@ -1,0 +1,414 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Author (V\056 Karthik)
+/CreationDate (D\07220261121024840\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261121024840\05300\04700\047)
+/Subject (\050unspecified\051)
+/Title (Skill 4 \055 Amazon S3 Versioning and Lifecycle)
+/Trapped (\057False)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 5 0 R 13 0 R 15 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 5924
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.717647 .788235 .839216 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.356863 .396078 .45098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Cloud Infrastructure and Services | Skill 4) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 753.685 cm
+Q
+q
+1 0 0 1 57.02362 730.685 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 18 Tf 23 TL 53.11717 0 Td (CLOUD INFRASTRUCTURE AND SERVICES) Tj T* -53.11717 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 710.685 cm
+q
+.266667 .329412 .415686 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL 175.4997 0 Td (Course Code: 25CS2206E) Tj T* -175.4997 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 692.685 cm
+q
+.266667 .329412 .415686 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL 162.6682 0 Td (2026\2262027 Even Trimester \(T5\)) Tj T* -162.6682 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 669.8425 cm
+Q
+q
+1 0 0 1 57.02362 646.8425 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 18 Tf 23 TL 207.1072 0 Td (SKILL 4) Tj T* -207.1072 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 626.8425 cm
+q
+.266667 .329412 .415686 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL 47.11317 0 Td (Amazon S3 Bucket Versioning, Version Restoration and Lifecycle Configuration) Tj T* -47.11317 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 601.1654 cm
+Q
+q
+1 0 0 1 79.37008 497.1654 cm
+q
+.85098 .917647 .968627 rg
+n 0 104 119.0551 -104 re f*
+.090196 .211765 .364706 rg
+BT /F2 9.5 Tf 12 TL ET
+BT 1 0 0 1 6 87.5 Tm (Student Name) Tj T* ET
+0 0 0 rg
+BT /F1 9.5 Tf 12 TL ET
+BT 1 0 0 1 125.0551 87.5 Tm (V. Karthik) Tj T* ET
+.090196 .211765 .364706 rg
+BT /F2 9.5 Tf 12 TL ET
+BT 1 0 0 1 6 61.5 Tm (Roll Number) Tj T* ET
+0 0 0 rg
+BT /F1 9.5 Tf 12 TL ET
+BT 1 0 0 1 125.0551 61.5 Tm (2520030053) Tj T* ET
+.090196 .211765 .364706 rg
+BT /F2 9.5 Tf 12 TL ET
+BT 1 0 0 1 6 35.5 Tm (Experiment) Tj T* ET
+0 0 0 rg
+BT /F1 9.5 Tf 12 TL ET
+BT 1 0 0 1 125.0551 35.5 Tm (Skill 4) Tj T* ET
+.090196 .211765 .364706 rg
+BT /F2 9.5 Tf 12 TL ET
+BT 1 0 0 1 6 9.5 Tm (Platform) Tj T* ET
+0 0 0 rg
+BT /F1 9.5 Tf 12 TL ET
+BT 1 0 0 1 125.0551 9.5 Tm (Amazon Web Services \(AWS\) \226 S3) Tj T* ET
+q
+1 J
+1 j
+.65098 .717647 .784314 RG
+.5 w
+n 0 104 m 436.5354 104 l S
+n 0 0 m 436.5354 0 l S
+n 0 0 m 0 104 l S
+n 436.5354 0 m 436.5354 104 l S
+n 0 78 m 436.5354 78 l S
+n 0 52 m 436.5354 52 l S
+n 0 26 m 436.5354 26 l S
+n 119.0551 0 m 119.0551 104 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 474.4882 cm
+Q
+q
+1 0 0 1 57.02362 447.4882 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (1. Aim) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 400.9882 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31.2 Tm /F1 9.3 Tf 13.5 TL (To enable versioning on an Amazon S3 bucket, upload the same file with different contents, view and restore an) Tj T* -0.056325 Tw (earlier version, and configure an S3 Lifecycle rule to transition eligible objects to S3 Glacier Flexible Retrieval after 30) Tj T* 0 Tw (days.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 373.9882 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (2. Prerequisites) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 354.4882 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.2 Tm /F1 9.3 Tf 13.5 TL (\177 An active AWS account with access to the AWS Management Console.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 334.9882 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.2 Tm /F1 9.3 Tf 13.5 TL (\177 Basic knowledge of navigating the AWS Management Console.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 315.4882 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.2 Tm /F1 9.3 Tf 13.5 TL (\177 Access to Amazon S3 with permissions to create and manage buckets.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 288.4882 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 13 Tf 17 TL (3. Step-by-Step Procedure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 267.4882 cm
+q
+.184314 .333333 .592157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Part A: Enable Versioning on an S3 Bucket) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 247.9882 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.2 Tm /F1 9.3 Tf 13.5 TL (1. Sign in to the AWS Management Console and open the Amazon S3 service.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 228.4882 cm
+q
+BT 1 0 0 1 0 4.2 Tm 13.5 TL /F1 9.3 Tf 0 0 0 rg (2. Choose ) Tj /F2 9.3 Tf (Create bucket) Tj /F1 9.3 Tf ( and enter a globally unique bucket name \(example: ) Tj /F3 9.3 Tf (my-versioning-lab-2026) Tj /F1 9.3 Tf (\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 208.9882 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.2 Tm /F1 9.3 Tf 13.5 TL (3. Select the AWS Region, keep the remaining settings as required, and create the bucket.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 189.4882 cm
+q
+BT 1 0 0 1 0 4.2 Tm 13.5 TL /F1 9.3 Tf 0 0 0 rg (4. Open the bucket and select the ) Tj /F2 9.3 Tf (Properties) Tj /F1 9.3 Tf ( tab.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 169.9882 cm
+q
+BT 1 0 0 1 0 4.2 Tm 13.5 TL /F1 9.3 Tf 0 0 0 rg (5. Scroll to ) Tj /F2 9.3 Tf (Bucket Versioning) Tj /F1 9.3 Tf (, choose ) Tj /F2 9.3 Tf (Edit) Tj /F1 9.3 Tf (, select ) Tj /F2 9.3 Tf (Enable) Tj /F1 9.3 Tf (, and save the changes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 148.9882 cm
+q
+.184314 .333333 .592157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (Part B: Upload the Same File Twice with Modifications) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 129.4882 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.2 Tm /F1 9.3 Tf 13.5 TL (1. Create a text file on your computer and enter the original content shown below.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 109.9882 cm
+q
+BT 1 0 0 1 0 4.2 Tm 13.5 TL /F1 9.3 Tf 0 0 0 rg (2. Open the S3 bucket, go to ) Tj /F2 9.3 Tf (Objects) Tj /F1 9.3 Tf (, choose ) Tj /F2 9.3 Tf (Upload) Tj /F1 9.3 Tf ( ) Tj /F4 9.3 Tf 13.5 TL (\256) Tj /F1 9.3 Tf 13.5 TL ( ) Tj /F2 9.3 Tf (Add files) Tj /F1 9.3 Tf (, select the file, and upload it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 90.48819 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.2 Tm /F1 9.3 Tf 13.5 TL (3. Open the same local file in Notepad, change its contents to the modified text below, and save it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 70.98819 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.2 Tm /F1 9.3 Tf 13.5 TL (4. Return to the same S3 bucket and upload the modified file again using the same object filename.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+5 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Symbol
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /ZapfDingbats
+/Name /F5
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F6
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2282
+>>
+stream
+Gau`U>?BQ=&:WeDbhKEdTN^oW\!B[R/M&Ja].\S0*$oU*=K*rF3G3j>Nat5V'*es63Eo6%`j4d%Dnc$::pBGIRd\W*i;Er<?;[@(7T5riEF<kjQ_U;t8&V=>kP.=?+CMVc,d9X*4h1N26sNh9-/_[11#$3r0]LO-$Xj(=it1?2IO3t3W%o!!)^4`$'?#(-^pAUETkF0%&BD2q!7I9A:FeXg2HW4\a)gb/"WX.-<D;=3RAN*idiuqm;uf]@n0$.Z*/P+'Kno-%Pi2HLUMhi4UCFY<)j%<&c;/g7J2NXB`[#BOqir,7O7?@RJB>^`NAk$k2tW$,NTn7bFi5H.Fj-0I8nW,0&pQ@[71."3.R#kDHnO>pr(TS)"u=JE86!1Y;EhrCcBaVXAtTdLdd&1)"g1sa1lG?873Y0dJarO&'s!<75KqZh?BeH62m+,fS:O6+=GdE!"kt'#lO\OZDB25[g^PKN$BFT'GSVZ3_DIP[,*h45aj5:#[Cq;t&iu`*J:nYD6N"ZIm7.3fS9j)r2IS/@JU)c2R(b:n-'V7C&\._Em6APi9)!3$fi3Omr=:'JlJX5c)M!'PL2PNeT#P71dL:D0cnP>]AdI8lo?bB\hf$)!"38EJ&DR*biZb_=ra+GTOqn8WeC'sJVEaT-L\!=s&rSX&(,Cr;R(b3gkWqp;_-CDDHh`>fr7@8l,tLGDgpi0SMu:&EP,p-\^DM#U7Lgip"KVHsQ/&-^4ZaJ^:.F/27E@M:]TTQ3Wk%nm)nZe#XVJ-5T#O=3lStN+Kc+5':aT^Do]L%n$98.$>RI'glO`_fOlE//VSVpoegDXemK&eg'0''O,u;^Gp+h)Lr<*m9:$urOMTZ&Gbn\/1oKAe3`2r#&.:)\?2F[?Ha:6$1>N??d^sWgd2nZ-%KVfG)@ni=p2'8;>e.-]pQ.?Uk0$FuW_XW7c?g&;=E/u'?C=b(`.Urml7a?plh/rr'#cmp!&Bbl6h5]S&+PG=FH`sG7[e8/q*'5.78$KiPK[b^emu;KJROaYGeB*DJ-^kKN6V=9bLM.#GiObp7)0\uh;>8BrJ\P/:QFoo`W_jXRI\7CTT%h;*b8OK_pVLl4o#J1G(f*eBm>QnJd-(6;6`nm[72@8W4i5aqB[Z8[NtYV_8cc?dk]NG3Df`AS"ent(ET$g^Juu^\9mpLAk`@su#h75hU./&o.[e<@U;=<#8:ikJ?n;k`Bh;KVKXToC^Q^\G`Yje'4@cU$?o1Z5fPF&P1Bo_cVb#:WoGE,22J[VOKbhsW5T%HP&LTpbk=!KDjX*0(3T-Q\GAS/(k=0Dg/LB^?3::o?62eqmLMHd&?:_rK_P+;b8<9%^]GH(pe.OQn,"bS(=>bjl1?q.:Qsm46/`";h7C]#WGO*4L%I'HA*bh@pJF0RDO#>/`IE$66r,*<r?Q$kr41MX+fj;i5HcAmiHo%Vc)qr^>/Rs*1BGe(J0ifm0>5`!HYWB\NE;^IMIlejG3C%6t>aQ_h*a"ZZ>\kRX0D,?7@U*X&YZefM)@IKW%_N(Ph7/)=oaSiXis&i?2__8O%D40/:s1L*UJ5SXC/^`8;2J$3YErX`B.0:4ph&Za"`E>!L`ReZrI'7SYWL[@eb16jY9.TU+F0c*>']+9>B%D#Zfe<LKlitSgZX8hr$Z"`-1n(^D6pA*g$;nP4Q/*$5e(r3CH\Vdq.u]L]C+m]gPi%tnbo&*E_rg-RuRi]on(d$2s.DsZe&c_O^N?%_a`sVZeAi7]*/J:dp/GEpc15,3OQ!<%=VXK\8;c0&JT,4-X%B,XCmZ!MN\rGHeEkW>jC?1"^K2BP@[paD?XCV*9,B?7'1GsR$Ek$q0l&-nJ%9<%]t"0+i-")%MEnqXDPVDHeOhQE874Q-Wt7*Nf)=[p.`A#B4<F_[?a:Niq7k<,^G\u^put21`UTOMc0$A5fM6kFX>#QGcXJ3kT^S-r]BhV*%*)c['3W"pfk"kbnUHWHZkJ`-XDf<DA]]XoL9Ge;nph+L2=T--^9l[;UZdX(#P?D4Z*[L%.dY/TrpIf,D5,`[AE?G9kR8_Iq>dllf[Em%e-gM=iHUn>b9SXG;1IK=jHW5j6Z6?SGZ`Z(`)b-h<g_LqKNmG?Vd<GMks$eNiCDno(2!2ZRpY$e1=$cPoL^>7e>H=K>T9Q1f=+.D'cX_\6+PYN"D/5kU!*N_^-0+M'>dJT^(#B#>,]j3p*j:co";Nr?E*BPSZ)>ft8iaIqg\YM'k@=nF8[*ZU+!;ed:-jnY8"R"-#LbPsI3[_fcTjq=<\]rC295,@_iXp>P4"4%g0,~>
+endstream
+endobj
+15 0 obj
+<<
+/Contents 16 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 976
+>>
+stream
+GauHJd>ls>&:F4RbbJC<N$M#[Pd_ooK*!LKk55<DM=NBp-'tFQG==a193UMBSI=EYJSdZH`AMjPAp<SU$,+f4D776l2.!IaU`%`(d[]E$J&7!6ipR%$do,6Q=BSWA0>K&DB;r]0Nseur^Z\Oj/BPECOCtXcCJeT",0sCmbT7YW/>a[maAF`JV-pqIQ/H&_(.hY[j[E'KYaZ2r:3@V!A/4.8aQ^lP/Dlq*D"2l0=m<R>)a@L0fseIgp0K]#iEtAfe]&a3"m[gDru)NA**]]EoZTP]7Y/n&rur)9n`<_>=VAFoWJE[j:?(t]`<dq:S/<C#N(7>;;+@KkYDVpAb<sDgJsX"+\/h'Bb+l46HI]ll%A@k!BZq\_WV,@fMk$'aWqP8Be9bbt*dZX\TR(m!<-q31]XT#blT57t[gJZa$KKD?Z6aDeSiR+'mI/EeY#ABo7/YDY]":ThUrE#JraRckn#6/@DMOp<565r2ec,TXN2X_gPkZB'dE4Y(5We?08W>FK<]NCs1CT?T'#!#:cq(ZV_d.kr'\?:IPO;EAfT6YfU^K%XV`/*Nis0fZH`);-XGl"L)A<Og?W?&kfVZLbBOhdT=W-lD[m)B][CV\/ZLbH>'=@?#P/\2]4bM"B3[&,?b>L*?no[\[T87EB37*a!U^4&\YQU^f*&ZUWBbUK`:?(M^l!D*[b(#5>B+pdqbFY0\RF,*g^,->*T/af]LAC&,TsN7$h!.(N1X(e=[,D[ojYZTabHV:j+"+)pq6b]i_^X]JGd)i]ebujQFG$-BJ"lTjs%h"SW!Z^n,*;hF5[5<2W$ut=iV\/-(Kk!_cqC#=b:`d:+LP6\3PY7'Hl=63mW9ZU_D__/*HsSS\A]J.1lNKNUYk8m;9Sli-P<4UUsSqB-2-A3h9WadH*q]%/##kc/7I*G7g<2*V'[=ZI8ksL@Hc__3piZM_'3C"5nQOU4NT[/*Xk,Q39-NL/H,a??$9<~>
+endstream
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000370 00000 n 
+0000000443 00000 n 
+0000000492 00000 n 
+0000006468 00000 n 
+0000006667 00000 n 
+0000006751 00000 n 
+0000006858 00000 n 
+0000006970 00000 n 
+0000007075 00000 n 
+0000007153 00000 n 
+0000007237 00000 n 
+0000007353 00000 n 
+0000007554 00000 n 
+0000009929 00000 n 
+0000010130 00000 n 
+trailer
+<<
+/Size 17
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+11198
+%%EOF

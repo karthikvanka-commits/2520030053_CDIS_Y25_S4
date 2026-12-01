@@ -1,0 +1,421 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Author (V\056 Karthik)
+/CreationDate (D\07220261121025242\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261121025242\05300\04700\047)
+/Subject (\050unspecified\051)
+/Title (Skill 5 \055 AWS CLI EC2 Instance Management)
+/Trapped (\057False)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 5 0 R 11 0 R 13 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 6133
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.717647 .788235 .839216 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.356863 .396078 .45098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Cloud Infrastructure and Services | Skill 5) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 765.0236 cm
+Q
+q
+1 0 0 1 57.02362 744.0236 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 17 Tf 21 TL 63.53367 0 Td (CLOUD INFRASTRUCTURE AND SERVICES) Tj T* -63.53367 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 725.0236 cm
+q
+.266667 .329412 .415686 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL 178.4594 0 Td (Course Code: 25CS2206E) Tj T* -178.4594 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 708.0236 cm
+q
+.266667 .329412 .415686 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL 166.2112 0 Td (2026\2262027 Even Trimester \(T5\)) Tj T* -166.2112 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 690.8504 cm
+Q
+q
+1 0 0 1 57.02362 669.8504 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 17 Tf 21 TL 137.1692 0 Td (SKILL 5 \226 EXPERIMENT 5) Tj T* -137.1692 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 650.8504 cm
+q
+.266667 .329412 .415686 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL 118.0687 0 Td (AWS CLI Commands for EC2 Instance Management) Tj T* -118.0687 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 630.8425 cm
+Q
+q
+1 0 0 1 79.37008 534.8425 cm
+q
+.85098 .917647 .968627 rg
+n 0 96 119.0551 -96 re f*
+.090196 .211765 .364706 rg
+BT /F2 9 Tf 12 TL ET
+BT 1 0 0 1 6 81 Tm (Student Name) Tj T* ET
+0 0 0 rg
+BT /F1 9 Tf 12 TL ET
+BT 1 0 0 1 125.0551 81 Tm (V. Karthik) Tj T* ET
+.090196 .211765 .364706 rg
+BT /F2 9 Tf 12 TL ET
+BT 1 0 0 1 6 57 Tm (Roll Number) Tj T* ET
+0 0 0 rg
+BT /F1 9 Tf 12 TL ET
+BT 1 0 0 1 125.0551 57 Tm (2520030053) Tj T* ET
+.090196 .211765 .364706 rg
+BT /F2 9 Tf 12 TL ET
+BT 1 0 0 1 6 33 Tm (Experiment) Tj T* ET
+0 0 0 rg
+BT /F1 9 Tf 12 TL ET
+BT 1 0 0 1 125.0551 33 Tm (Skill 5 \226 Experiment 5) Tj T* ET
+.090196 .211765 .364706 rg
+BT /F2 9 Tf 12 TL ET
+BT 1 0 0 1 6 9 Tm (Service) Tj T* ET
+0 0 0 rg
+BT /F1 9 Tf 12 TL ET
+BT 1 0 0 1 125.0551 9 Tm (Amazon EC2 using AWS CLI) Tj T* ET
+q
+1 J
+1 j
+.65098 .717647 .784314 RG
+.5 w
+n 0 96 m 436.5354 96 l S
+n 0 0 m 436.5354 0 l S
+n 0 0 m 0 96 l S
+n 436.5354 0 m 436.5354 96 l S
+n 0 72 m 436.5354 72 l S
+n 0 48 m 436.5354 48 l S
+n 0 24 m 436.5354 24 l S
+n 119.0551 0 m 119.0551 96 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 520.6693 cm
+Q
+q
+1 0 0 1 57.02362 495.6693 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (1. Aim) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 464.6693 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.1 Tm /F1 8.9 Tf 12.5 TL (To use AWS Command Line Interface \(AWS CLI\) commands to list all running EC2 instances in a selected AWS Region,) Tj T* (stop an instance, start it again, and finally terminate it. Capture the output of each command.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 439.6693 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (2. Prerequisites) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 421.1693 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.6 Tm /F1 8.9 Tf 12.5 TL (\177 An active AWS account and an EC2 instance available for the experiment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 402.6693 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.6 Tm /F1 8.9 Tf 12.5 TL (\177 AWS CLI installed on the computer \(AWS CLI version 2 recommended\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 384.1693 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.6 Tm /F1 8.9 Tf 12.5 TL (\177 AWS CLI configured with credentials that have permission to describe, stop, start and terminate EC2 instances.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 365.6693 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.6 Tm /F1 8.9 Tf 12.5 TL (\177 The target AWS Region and EC2 instance ID.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 340.6693 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (3. Configure and Verify AWS CLI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 322.1693 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.6 Tm /F1 8.9 Tf 12.5 TL (Open Command Prompt, PowerShell, or a Linux terminal and check the CLI installation:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 309.4693 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 2 Tm /F3 7.2 Tf 9.2 TL (aws --version) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 290.9693 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.6 Tm /F1 8.9 Tf 12.5 TL (Configure credentials and the default Region if they are not already configured:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 278.2693 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 2 Tm /F3 7.2 Tf 9.2 TL (aws configure) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 249.2693 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 14.8 Tm /F4 8.2 Tf 11.5 TL (Enter the AWS Access Key ID, Secret Access Key, default Region \(for example, ap-south-1\), and output format \(for example, json\).) Tj T* (Use credentials securely; do not share access keys.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 230.7693 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.6 Tm /F1 8.9 Tf 12.5 TL (Verify the identity associated with the configured credentials:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 218.0693 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 2 Tm /F3 7.2 Tf 9.2 TL (aws sts get-caller-identity) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 193.0693 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (4. Step-by-Step Procedure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 173.0693 cm
+q
+.184314 .333333 .592157 rg
+BT 1 0 0 1 0 2.7 Tm /F2 10.3 Tf 13 TL (Step 1: Set the AWS Region) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 142.0693 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.1 Tm /F1 8.9 Tf 12.5 TL (Replace the sample Region with the Region in which your EC2 instance is located. This example uses Mumbai) Tj T* (\(ap-south-1\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 129.3693 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 2 Tm /F3 7.2 Tf 9.2 TL (aws configure set region ap-south-1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 109.3693 cm
+q
+.184314 .333333 .592157 rg
+BT 1 0 0 1 0 2.7 Tm /F2 10.3 Tf 13 TL (Step 2: List All Running EC2 Instances in the Region) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 78.36929 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.1 Tm /F1 8.9 Tf 12.5 TL (Run the following command to retrieve instances whose state is running. The query displays the instance ID, instance) Tj T* (type, and state.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 65.66929 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 2 Tm /F3 7.2 Tf 9.2 TL (aws ec2 describe-instances \\) Tj T* ET
+Q
+ 
+
+endstream
+endobj
+5 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1649
+>>
+stream
+Gb"/'hf%7-&:X@\EA0'h?"-PQWF#]&d&#P0?l62hkT60V0G5CAeZVeK!i+$?^*>5/EbrX:lOJ?1!lVH4*fo3,GMb,-3;DOfhf0.qlP+gDblsHNF9X?F*2\5$S*B-c6io=:GlT)q6cqM6+cE;b_qX'=`.Q*-!M2q(b'XPd'$lR8#]fDo-e'*Jb2@TqDA&C$,3$(9&E`e^c[`7@GCgA3pREW7F_BjKXe5P51aJ%W*#IdWEflV]!ggl"M-?r,er>h8M?L)YH:VOK_e6LYQt@4\04=Ve9Rer>Y*]YiZtf2)ge"/kl$ji^rVW=2,Od.=R)]fOd8*h9c:X?0X^uN!PScE(qW\@gTT4R\7gp4;KJ$,p#)*_@a^g]L>,iL\Iu7LF9T*)4,*io?cuN%B]<c]*CLmBA2+<WCG@S.nl.iWMmMi,@0RbNf4MB*U=k)n)ONZ4:)8GXS>UF+>E4W"/fsTLdR#O>3R4T@`2&`j3c/_W%0^QH+jaJE_%PZlq;*ZHNpkE]X&duUbaK&!$]Aq/XU21Nc8AO?Qg'7;f_>oWDY.#%,F>f=T(Ad14q20Y@4nKtJE8Xhh_C^>.I)XR0q\btiY@S`ToN(ZO>FY/n?[]N=qWXm9l#=sjijb4mcO[l`gr>2@3LD1_P!"_(M8PWehn%DtP5)k[&7Bp+6dAqsl#.Xd*gRTq=JH<O_(l3/>_b#V)n'::Q5-WF\CP5F"G&KJ'KQ6g+9Z<ZD`1PFong;?ZPR2\!'QZ9T#+0d\U@U0q2gn:h/V0<=32p*37%T[N94];8;1<ob"#p%;&T0!.)!lOhWPkU%8$@t^hokDd!V(`W`L2P%jK7l\q2P/L>Zj$$jUc"dXpfd$$-D9[('sE&FikTN%+U"<g0ngoqW[*d\P_fadk!"#R!XI21*g^O8=99gD?'hlh4\<jjTm@!fXaYpN\teL\E;tbk#Q9NEuIYW8joJ"t7N)RhoBfb1'-ir,Lu!nO8k5J^;Z..V.nrX_Zsp/QT#XMQ`FfrILA3[%>j-XM4MWIs]ng!710?@WS>+_U%23<9\3"e%*g`Y:f^jY*[6ZPMLWF4pM&6*/_2qV+[SZ'o5.*4d52;H1c#[_m(*`c3*)"Z.kMM?)A*p[mLU"rYATCRmO$@NKEOiYgUL%Ne#cq9mk],-hSTq"*5gm@k;J.!aM._g74')en==o$[A2>R9V>FBoTGngS'l\lI:?<SDL$8E]Q>NOf7O_ahu8=IDgFY=-O5%R;0KlCJNLqodf=kWu3gtX!fDGijl/FaB7Ym&NV_=`?)FQ7Gd"JohPHOUlHoi/-q9elg=c\NSL*lha;o*Sf^FPS:PWYZ:M]%IR<5.MTOqHnj<NU/W%rVbY%$M/D5ddN+22L?X1$.`apFnYJd8SCt?N.=(#.S%A8ZV9_QpA2]@!k,b=GN@4G9K(?QV!7#,'0>i-Y"eG8\%F7%,g]/qf=8='9VEa.gQhB3i3_QbMn#\4>(?RBnG*6-#P(E-7bN(GRXU=AKf)Rq2R=fT]*bI248e*5:Q>[i8@or9;oX65csN8WSPWBtZ_ciW@(`[rImZ:+U&?T(n#b3iTKZtp\9I:DKh_`P[TRB!lD*`^Tm`WoelG?6W^Q+:J36\+\X+T!Qj:U2'2e/04k&`2]1CD1c]s8H(M)[%#V$\PsdEW~>
+endstream
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1791
+>>
+stream
+Gatm;gQ(#H&:O:S$j%,^K/H^UF`#N]G+00u(<Im]g4ppaZp_*_eL_uQmK2djG=Z!j4*KsKZ/K!;*6oPLjiiO4K5YN)`]:gf9=TFBJML?1J\&dRjXn,I:-MBC5QfmQJ-9<%\-F;?&YhP&rG=k`fM2eC-ug*u)7YWM2"Dm4_/io!][9Lm/1-pMd+F/1hjGVBo0],PiK<R3+V<7HU(HU:,>UCkK+/S/meSOWc=)$_Pt_>O@U0A<lR(1W/O:'W/7e^H`_sY1Y]r^F%(u%;q%8q=NPRcc+c5o8hMHRcHmJ[qSM8+i*K2+KKQ>C-k=r\&X6$poF.p!8mR/WRNYUHd5ld,^AkZIEj:DmRH@Zqe9EAKBHCNB5c<BscehKKJF?+KkJbB8c_Z4tuJUIb?$!Qp/W'e(S1q2T`>#l44!.W'N>sH/'ep1F)SX.59P2f[6>5UU2K%]?0on:sIO>2AUWjkf*Eg@J5Mo*F'rVODu!4-*DQ6lseR6qj94[02sZ&04*Fq3Uu26q[_B5aW`jKOtLmllhYY9(HnlPK0RC8$?IjH[gJLM)C2b!oHl"t`lD4;TJ3@TY@5W:o5e>:35u&T`)!)OQNJN8A>(?#Cq[(Bq2qRk+U9-k"je/:2tPMKf4AKe*]Ig.oUdG<qHb[l%ikK!L_q\V=?OiB86dC5hj)09tZ40SWW-Plk<M6D_\1TM(*a]ZMK@5G&k.+,oV_SB*uG!5^->$5*Y8>&jJddZb\pFD5JqK5#)2@d4PM]c*UMbKp)N7M/%A#EBHA'sYqY']pBV^u[cMb^gXQdDN2;N_7R.PJP^<6qHCDaJD.r<[!;d#FVk^'X4oih=,pX7Cb)9[?PHiU*Y!6EULp,5*CIe6Hae\.p3s[rCE/.O#W_$7jicbEre5/F-@?L+l6u_G7ba-)=p+_MI->tdSB[VW\i4";5D20:^61n\Dd&l$JD;&1FS^FoUZe"j$33+enKkmF52@c1:pQ"ct,)u3J1s(V!u_@bE#qO`>_\0,IDT!k/1K0cAZk!hlf^"(@AE.jWhi++-6f1iX;FhVj'2a#$Zku@&mh#m%AKo:I0n")gteMQ_NdV%SV$aT^gX2d2HH;P&acKa::262.\2qGPliY&Dp5$UC#!7dG8?^nj1!j0XEU"9OY2d2YMWD7Y2kI'8hlI7Q\-F2iogb)n>/lO=<X<\EZ#7!(Ip;C,[Q#>*g-9_kP3@jqN;lo\8rG:B8"FPNh\@_[ZR,l!mWpIXFId91*L\Hg)\,@HC-m`^[B3RuM^T`=:RA$[ukQT?Li)H%UY9OiabBp>]gH8=En%V.gM8,"2ep1JA+$Qg:)jC#V9A[^1Ul;sLNj+8"4rDG-f]\Y.Ka55h@P$?/&I.i\g_U#B"NpK7/(#+#jai2N+6Idm4sAFF4DTY%6uTLY$eF-aJ2b,,@TS,$\ME\ROD`"$E)*:c.'?fF$,T$=T70oKeD0YEkmD5!C\C=<Er)\Z#*I/khu_CSY&@,qq"W`lVL9b-m-LQgT'BJVeO3&-d[K0Xt^Ut"=T'K5DM9M/^t^&ARo)c>;O.r;4`(8q<miLCaOeW[[](R-QFZgQaJ'"3Qt&")&bEEkDh>%Z2^bplMS69ec8N55>U,[5AmeJ=i1j*%\c9oP"=[pT4eW1$_P`\>/SF?q0D/X:pbaNQj_I$*C:VqhQ!VbjCP;q#g!BgZ6J.stScGH3BMGifPbTWWo3DYn\IT&C*X['!,;W"_ba@D)'4Mm;*ZpgIj&k"JcbdDts]n^:%fIY0H&5RN@p!`nH'c_Rk*)s]mkgY^Se?quq19`>2:TN!`~>
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000367 00000 n 
+0000000440 00000 n 
+0000000489 00000 n 
+0000006674 00000 n 
+0000006873 00000 n 
+0000006935 00000 n 
+0000007042 00000 n 
+0000007154 00000 n 
+0000007259 00000 n 
+0000007375 00000 n 
+0000007576 00000 n 
+0000009318 00000 n 
+0000009519 00000 n 
+trailer
+<<
+/Size 15
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+11403
+%%EOF
